@@ -1,0 +1,61 @@
+{
+ "posicao_em": "2025-12-31",
+ "carteira_a_receber": 444412.22,
+ "serie_de_vendas": {
+  "meses_usados": 11,
+  "media": 329797.04,
+  "desvio": 84096.31,
+  "minimo": 149115.45,
+  "maximo": 432878.44,
+  "variacao_pct": 25.5
+ },
+ "esteira": {
+  "0": 0.141,
+  "1": 0.4917,
+  "2": 0.1644,
+  "3": 0.06,
+  "4": 0.0203,
+  "5": 0.0086,
+  "6": 0.001,
+  "7": 0.0003
+ },
+ "defasagem": {
+  "0": 0.2911,
+  "1": 0.6662,
+  "2": 0.0428
+ },
+ "meses": [
+  {
+   "mes": "2026-01",
+   "ja_vendido": 339656.28,
+   "venda_nova_mediana": 49120.76,
+   "total_mediana": 388777.04,
+   "total_p10": 374860.42,
+   "total_p90": 397335.69,
+   "parcela_firme_pct": 87.4
+  },
+  {
+   "mes": "2026-02",
+   "ja_vendido": 61606.89,
+   "venda_nova_mediana": 219880.86,
+   "total_mediana": 281487.75,
+   "total_p10": 206380.37,
+   "total_p90": 318166.54,
+   "parcela_firme_pct": 21.9
+  },
+  {
+   "mes": "2026-03",
+   "ja_vendido": 28610.01,
+   "venda_nova_mediana": 272353.71,
+   "total_mediana": 300963.71,
+   "total_p10": 227055.41,
+   "total_p90": 342430.87,
+   "parcela_firme_pct": 9.5
+  }
+ ],
+ "trimestre": {
+  "ja_vendido": 429873.17,
+  "venda_nova_mediana": 531357.11,
+  "total_mediana": 961230.28
+ }
+}

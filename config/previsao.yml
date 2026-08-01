@@ -1,0 +1,26 @@
+# Como a previsão é feita.
+
+base:
+  caminho: "../base-sintetica-seguros/dados/tratado"
+  repositorio: "https://github.com/Lucasnevesads/base-sintetica-seguros"
+
+# O dia em que a previsão é feita. Tudo até aqui é histórico; daqui para
+# frente é previsão. Fixo para a demonstração ser reproduzível.
+data_de_corte: "2025-12-31"
+
+# Quantos meses prever.
+horizonte_em_meses: 3
+
+# Quantos meses do começo da série ignorar ao estimar a venda futura.
+#
+# A operação começou em janeiro de 2025 e os primeiros meses são de
+# arranque, não de regime. Incluí-los puxaria a estimativa para baixo por
+# um motivo que não vai se repetir. Ver docs/decisoes.md.
+meses_de_arranque: 1
+
+simulacao:
+  # A incerteza é medida por simulação, não por fórmula fechada.
+  # Ver docs/decisoes.md.
+  rodadas: 4000
+  # Faixa mostrada no relatório.
+  percentis: [10, 50, 90]

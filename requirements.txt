@@ -1,0 +1,9 @@
+# Três dependências, e nenhuma biblioteca de série temporal.
+#
+# Não tem statsmodels, prophet nem sktime. Doze pontos mensais não
+# sustentam nenhum deles, e usar um daria a uma média a aparência de
+# modelo. Ver docs/decisoes.md.
+
+pandas
+numpy
+pyyaml

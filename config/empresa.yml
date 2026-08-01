@@ -1,0 +1,13 @@
+# O nome da empresa mora SÓ aqui.
+
+empresa:
+  nome: "Norte Garantia"
+  nome_curto: "Norte"
+  ramo: "Corretora de seguro garantia"
+  cidade: "Belém"
+  uf: "PA"
+  fundacao: 2019
+
+dados:
+  sintetico: true
+  seed: 42
