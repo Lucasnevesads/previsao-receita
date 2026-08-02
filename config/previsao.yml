@@ -2,7 +2,7 @@
 
 base:
   caminho: "../base-sintetica-seguros/dados/tratado"
-  repositorio: "https://github.com/Lucasnevesads/base-sintetica-seguros"
+  repositorio: "https://github.com/lucasnevesbr/base-sintetica-seguros"
 
 # O dia em que a previsão é feita. Tudo até aqui é histórico; daqui para
 # frente é previsão. Fixo para a demonstração ser reproduzível.

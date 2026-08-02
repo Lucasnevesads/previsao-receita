@@ -89,10 +89,10 @@ Isso não é coincidência, é a tese do projeto se confirmando: **o que erra é
 ## Como rodar
 
 ```bash
-git clone https://github.com/Lucasnevesads/base-sintetica-seguros
+git clone https://github.com/lucasnevesbr/base-sintetica-seguros
 cd base-sintetica-seguros && pip install -r requirements.txt && python src/gerar_base.py && cd ..
 
-git clone https://github.com/Lucasnevesads/previsao-receita
+git clone https://github.com/lucasnevesbr/previsao-receita
 cd previsao-receita
 pip install -r requirements.txt
 python src/prever.py
@@ -133,14 +133,14 @@ Está em configuração, não no código, para que a escolha seja visível e dis
 - **Doze pontos mensais.** É pouco para qualquer coisa. Não dá para separar tendência de sazonalidade, nem afirmar que dezembro é forte: pode ser sazonal, pode ser sorte. A reamostragem não assume tendência nenhuma justamente por isso.
 - **A esteira de recebimento é estável por suposição.** Se uma seguradora mudar o prazo de repasse, a conversão de venda em caixa muda e o modelo demora meses para perceber.
 - **Não há funil.** Uma corretora de verdade sabe quantas propostas estão em cotação, e isso é informação de futuro muito melhor que a média histórica. A base não tem funil, e com ele o primeiro mês de "venda nova" deixaria de ser estimativa cega.
-- **Não há inadimplência de seguradora.** Toda parcela pendente é tratada como certa, só com data incerta. O projeto de [alerta](https://github.com/Lucasnevesads/alerta-comissao-atrasada) mostra que parte dela atrasa de verdade.
+- **Não há inadimplência de seguradora.** Toda parcela pendente é tratada como certa, só com data incerta. O projeto de [alerta](https://github.com/lucasnevesbr/alerta-comissao-atrasada) mostra que parte dela atrasa de verdade.
 - **A faixa depende do passado ser parecido com o futuro.** É a suposição de toda reamostragem, e ela quebra exatamente quando mais importaria: numa virada de mercado.
 
 ---
 
 ## 🧪 Sobre os dados
 
-Os dados são da **Norte Garantia**, uma corretora de seguro garantia **fictícia**, gerada em [`base-sintetica-seguros`](https://github.com/Lucasnevesads/base-sintetica-seguros). As seguradoras também são fictícias.
+Os dados são da **Norte Garantia**, uma corretora de seguro garantia **fictícia**, gerada em [`base-sintetica-seguros`](https://github.com/lucasnevesbr/base-sintetica-seguros). As seguradoras também são fictícias.
 
 Nenhum dado de cliente ou de empresa real é usado, em nenhuma etapa.
 
